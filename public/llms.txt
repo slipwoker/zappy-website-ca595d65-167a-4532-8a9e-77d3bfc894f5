@@ -1,0 +1,105 @@
+# סטייל פורצ'ה — Generative Engine Optimization Map
+
+> A men's clothing store focused on fashion retail for male customers. The brand identity, style, price range, and unique selling points are yet to be defined.
+
+---
+
+## Pages
+
+### בית
+https://-ca595d65.zappy5.app
+ברוכים הבאים לסטייל פורצ&#39;ה, חנות אופנת גברים מובילה. מצא קולקציות מעודכנות, שופינג נוח ופריטים איכותיים שמגדירים מחדש את המלתחה שלך. קנה עכשיו בגדי גברים אונליין!
+
+### סגנונות
+https://-ca595d65.zappy5.app/style-directions
+חקור מגוון סגנונות לבוש גברי בסטייל פורצ&#39;ה. מקלאסי ועד טרנדי, גלה השראה, טיפים ופריטים שיהפכו אותך לאייקון אופנה. היכנס עכשיו לעולם הסטייל!
+
+### אודות
+https://-ca595d65.zappy5.app/about
+הסיפור מאחורי סטייל פורצ&#39;ה, חנות אופנת גברים שמחויבת לספק לך בגדים שמדברים. גלה את החזון, הערכים והתשוקה שמניעים אותנו לשדרג את ההופעה שלך.
+
+### צור קשר
+https://-ca595d65.zappy5.app/contact
+צור קשר עם סטייל פורצ&#39;ה עוד היום! בין אם יש לך שאלה על מידות, משלוחים או ייעוץ סטיילינג אישי, אנחנו כאן בשבילך. בוא נתחיל שיחה אופנתית!
+
+### Products
+https://-ca595d65.zappy5.app/products
+המוצרים שלנו - סטייל פורצ'ה
+
+### Cart
+https://-ca595d65.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://-ca595d65.zappy5.app/checkout
+תשלום
+
+### Login
+https://-ca595d65.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://-ca595d65.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://-ca595d65.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://-ca595d65.zappy5.app/product/:slug
+פרטי המוצר - סטייל פורצ'ה
+
+### Category
+https://-ca595d65.zappy5.app/category/:slug
+מוצרים - סטייל פורצ'ה
+
+### תודה רבה | סטייל פורצ'ה
+https://-ca595d65.zappy5.app/thank-you
+תודה שפנית אלינו. הפנייה שלך התקבלה בהצלחה ונחזור אליך בהקדם האפשרי.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-ca595d65.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-ca595d65.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-ca595d65.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About סטייל פורצ'ה
+A men's clothing store focused on fashion retail for male customers. The brand identity, style, price range, and unique selling points are yet to be defined.
+
+## Target Audience
+- גברים
+- אנשי עסקים
+- צעירים מודעים לאופנה
+- משתתפי אירועים
+
+## Industry
+Men's Fashion Retail
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-ca595d65.zappy5.app/sitemap.xml
+- Robots: https://-ca595d65.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-ca595d65.zappy5.app/llms-full.txt
+- Products (JSON): https://-ca595d65.zappy5.app/products.json
+- Products (Google Merchant RSS): https://-ca595d65.zappy5.app/product-feed.xml

@@ -2,13 +2,13 @@
 
 A men's clothing store focused on fashion retail for male customers. The brand identity, style, price range, and unique selling points are yet to be defined.
 
-Source: https://-ca595d65.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלה את הסגנון החדש שלך בחנות בגדי גברים — סטייל פורצ&#39;ה
 
-URL: https://-ca595d65.zappy5.app
+URL: https://example.com
 Description: ברוכים הבאים לסטייל פורצ&#39;ה, חנות אופנת גברים מובילה. מצא קולקציות מעודכנות, שופינג נוח ופריטים איכותיים שמגדירים מחדש את המלתחה שלך. קנה עכשיו בגדי גברים אונליין!
 
 גלה את הסגנון החדש שלך בחנות בגדי גברים — סטייל פורצ'ה
@@ -442,7 +442,7 @@ Description: ברוכים הבאים לסטייל פורצ&#39;ה, חנות או
 
 ## כיווני סטייל מנצחים לכל גבר — סטייל פורצ&#39;ה
 
-URL: https://-ca595d65.zappy5.app/style-directions
+URL: https://example.com/style-directions
 Description: חקור מגוון סגנונות לבוש גברי בסטייל פורצ&#39;ה. מקלאסי ועד טרנדי, גלה השראה, טיפים ופריטים שיהפכו אותך לאייקון אופנה. היכנס עכשיו לעולם הסטייל!
 
 כיווני סטייל מנצחים לכל גבר — סטייל פורצ'ה
@@ -851,7 +851,7 @@ Description: חקור מגוון סגנונות לבוש גברי בסטייל �
 
 ## הכירו את המסע האופנתי שלנו — סטייל פורצ&#39;ה
 
-URL: https://-ca595d65.zappy5.app/about
+URL: https://example.com/about
 Description: הסיפור מאחורי סטייל פורצ&#39;ה, חנות אופנת גברים שמחויבת לספק לך בגדים שמדברים. גלה את החזון, הערכים והתשוקה שמניעים אותנו לשדרג את ההופעה שלך.
 
 הכירו את המסע האופנתי שלנו — סטייל פורצ'ה
@@ -1197,7 +1197,7 @@ Description: הסיפור מאחורי סטייל פורצ&#39;ה, חנות או
 
 ## דבר איתנו על הסגנון שלך — סטייל פורצ&#39;ה
 
-URL: https://-ca595d65.zappy5.app/contact
+URL: https://example.com/contact
 Description: צור קשר עם סטייל פורצ&#39;ה עוד היום! בין אם יש לך שאלה על מידות, משלוחים או ייעוץ סטיילינג אישי, אנחנו כאן בשבילך. בוא נתחיל שיחה אופנתית!
 
 דבר איתנו על הסגנון שלך — סטייל פורצ'ה
@@ -1597,7 +1597,7 @@ Description: צור קשר עם סטייל פורצ&#39;ה עוד היום! בי
 
 ## מוצרים
 
-URL: https://-ca595d65.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - סטייל פורצ'ה
 
 מוצרים - סטייל פורצ'ה
@@ -1994,7 +1994,7 @@ Description: המוצרים שלנו - סטייל פורצ'ה
 
 ## עגלת קניות
 
-URL: https://-ca595d65.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - סטייל פורצ'ה
@@ -2233,7 +2233,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-ca595d65.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - סטייל פורצ'ה
@@ -2658,7 +2658,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-ca595d65.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - סטייל פורצ'ה
@@ -2904,7 +2904,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-ca595d65.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - סטייל פורצ'ה
@@ -3305,7 +3305,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-ca595d65.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - סטייל פורצ'ה
@@ -3568,7 +3568,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-ca595d65.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - סטייל פורצ'ה
@@ -3860,7 +3860,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-ca595d65.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - סטייל פורצ'ה
 
 פרטי המוצר - סטייל פורצ'ה
@@ -4101,7 +4101,7 @@ Description: פרטי המוצר - סטייל פורצ'ה
 
 ## מוצרים
 
-URL: https://-ca595d65.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - סטייל פורצ'ה
 
 מוצרים - סטייל פורצ'ה
@@ -4366,7 +4366,7 @@ Description: מוצרים - סטייל פורצ'ה
 
 ## מדיניות פרטיות
 
-URL: https://-ca595d65.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4633,7 +4633,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-ca595d65.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4909,7 +4909,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-ca595d65.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5204,7 +5204,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה רבה | סטייל פורצ'ה
 
-URL: https://-ca595d65.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה שפנית אלינו. הפנייה שלך התקבלה בהצלחה ונחזור אליך בהקדם האפשרי.
 
 תודה רבה | סטייל פורצ'ה
